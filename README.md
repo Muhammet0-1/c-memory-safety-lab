@@ -1,6 +1,6 @@
 # Sports Data Parser — Secure C Memory-Safety Lab
 
-[![CI](https://github.com/Muhammet0-1/Sports-Data-Parser-PoC/actions/workflows/ci.yml/badge.svg)](https://github.com/Muhammet0-1/Sports-Data-Parser-PoC/actions/workflows/ci.yml)
+[![CI](https://github.com/Muhammet0-1/c-memory-safety-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Muhammet0-1/c-memory-safety-lab/actions/workflows/ci.yml)
 [![Language](https://img.shields.io/badge/Language-C11-00599C?logo=c)](https://en.cppreference.com/w/c/11)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -57,8 +57,8 @@ sudo apt install build-essential clang make
 ## Derleme
 
 ```bash
-git clone https://github.com/Muhammet0-1/Sports-Data-Parser-PoC.git
-cd Sports-Data-Parser-PoC
+git clone https://github.com/Muhammet0-1/c-memory-safety-lab.git
+cd c-memory-safety-lab
 make
 ```
 
